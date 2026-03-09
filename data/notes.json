@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": 1,
+    "title": "assalom dunyo",
+    "content": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptas accusamus repellendus ab magnam minima dicta dignissimos ratione ullam nulla velit?",
+    "createdAt": "2026-03-09T20:39:52.010Z",
+    "updatedAt": "2026-03-09T20:41:30.084Z",
+    "userId": 1
+  },
+  {
+    "id": 2,
+    "title": "goodbye world",
+    "content": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptas accusamus ima dicta dignissimos ratione ullam nulla velit?",
+    "createdAt": "2026-03-09T20:40:07.951Z",
+    "updatedAt": "2026-03-09T20:40:07.951Z",
+    "userId": 1
+  },
+  {
+    "id": 3,
+    "title": "salom world",
+    "content": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptas accusamus ima dicta dignissimos ratione ullam nulla velit?",
+    "createdAt": "2026-03-09T20:40:14.926Z",
+    "updatedAt": "2026-03-09T20:40:14.926Z",
+    "userId": 4
+  },
+  {
+    "id": 4,
+    "title": "assalom world",
+    "content": "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptas accusamus ima dicta dignissimos ratione ullam nulla velit?",
+    "createdAt": "2026-03-09T20:40:25.571Z",
+    "updatedAt": "2026-03-09T20:40:25.571Z",
+    "userId": 3
+  }
+]
