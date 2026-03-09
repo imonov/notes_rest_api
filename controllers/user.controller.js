@@ -75,4 +75,33 @@ export function deleteUserById(req, res) {
 
     data.splice(user, 1);
     writeData(filePath, data);
+
+    res.statusCode = 204;
+    res.send({ message: "user deleted" });
+}
+
+// update user info
+export function updateUserById(req, res) {
+    const id = Number(req.params.id);
+    const data = readData(filePath);
+
+    const userIndex = data.findIndex((e) => Number(e.id) == id);
+    if (userIndex == -1) {
+        res.statusCode = 404;
+        res.send({
+            message: "user not found",
+        });
+        return;
+    }
+
+    const { name, email } = req.body;
+
+    data[userIndex].name = name ?? data[userIndex].name;
+    data[userIndex].email = email ?? data[userIndex].email;
+
+    writeData(filePath, data);
+    res.statusCode = 200;
+    res.send({
+        message: "user info updated",
+    });
 }

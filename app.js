@@ -6,6 +6,7 @@ import {
     deleteUserById,
     getAllUsers,
     getUserById,
+    updateUserById,
 } from "./controllers/user.controller.js";
 import {} from "./controllers/notes.controller.js";
 
@@ -19,7 +20,7 @@ app.get("/users", getAllUsers); // barcha userlar
 app.get("/users/:id", getUserById); // id bo'yicha bitta user
 app.post("/users", createUser); // yangi user yaratish
 app.delete("/users/:id", deleteUserById); // id bo'yicha userni o'chirish
-// app.put("/users/:id"); // id bo'yicha user ma'lumotlarini o'zgartirish
+app.put("/users/:id", updateUserById); // id bo'yicha user ma'lumotlarini o'zgartirish
 
 // // note
 // app.get("/notes"); // barcha noteslar

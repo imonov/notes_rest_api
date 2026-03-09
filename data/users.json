@@ -1,7 +1,17 @@
 [
   {
     "id": 1,
-    "name": "Anvar",
+    "name": "Abror",
     "email": "anvar@tokio.uz"
+  },
+  {
+    "id": 3,
+    "name": "Anvar",
+    "email": "anvar@klfjuegh.uz"
+  },
+  {
+    "id": 4,
+    "name": "Anvar",
+    "email": "krjgh@klfjuegh.uz"
   }
 ]
